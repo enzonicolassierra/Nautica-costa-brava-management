@@ -1,0 +1,21 @@
+services:
+  - type: web
+    name: costa-brava-management-demo
+    runtime: docker
+    plan: starter
+    healthCheckPath: /api/health
+    envVars:
+      - key: COSTA_BRAVA_DATA
+        value: /var/data
+      - key: COOKIE_SECURE
+        value: "1"
+      - key: SESSION_SECRET
+        generateValue: true
+      - key: DEMO_USER
+        value: demo
+      - key: DEMO_PASSWORD
+        value: CostaBrava2026!
+    disk:
+      name: costa-brava-data
+      mountPath: /var/data
+      sizeGB: 1
