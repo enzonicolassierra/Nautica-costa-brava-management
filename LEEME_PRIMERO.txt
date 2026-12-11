@@ -1,0 +1,11 @@
+COSTA BRAVA MANAGEMENT — DEMO PROFESIONAL
+
+1) Para probar en Windows: descomprimir el ZIP y ejecutar INICIAR.bat.
+2) Usuario: demo
+   Clave: CostaBrava2026!
+3) La aplicación abre en el navegador local. Los datos de muestra son ficticios.
+4) Para crear un instalador .EXE: instalar Python 3.11+ e Inno Setup 6 y ejecutar build_windows.bat.
+5) Para disponer de un enlace web público: publicar el proyecto en un hosting compatible siguiendo README.md. Este ZIP no incluye una URL pública ya desplegada.
+
+Incluye imagen de marina integrada localmente, por lo que no depende de servicios externos para mostrar la imagen principal.
+Demo de portfolio; no usar con datos reales ni como sistema fiscal/contable certificado.
